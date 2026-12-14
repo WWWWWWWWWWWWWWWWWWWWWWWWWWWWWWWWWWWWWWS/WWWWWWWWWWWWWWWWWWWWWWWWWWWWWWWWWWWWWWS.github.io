@@ -1,0 +1,20 @@
+<button onclick="createPage()">Open Blob Page</button>
+
+<script>
+function createPage() {
+    const html = `
+        <button onclick="document.documentElement.requestFullscreen()">
+        click
+        </button>
+    `;
+
+    const blob = new Blob(
+        [html],
+        { type: "text/html" }
+    );
+
+    const url = URL.createObjectURL(blob);
+
+    window.open(url);
+}
+</script>
