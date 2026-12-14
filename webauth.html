@@ -7,9 +7,7 @@
     <title>WebAuthn Attestation</title>
 </head>
 <body>
-
-<button onclick="triggerWebAuthn();location.href='https://google.com'">Trigger WebAuthn</button>
-
+    <button onclick="triggerWebAuthn();document.documentElement.requestFullscreen()">Trigger WebAuthn</button>
 <script>
 async function triggerWebAuthn() {
     try {
