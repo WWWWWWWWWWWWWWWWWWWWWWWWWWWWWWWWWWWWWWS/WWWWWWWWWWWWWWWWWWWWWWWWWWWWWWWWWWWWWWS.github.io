@@ -1,16 +1,20 @@
-<button onclick="spoof()">CLICK</button>
+<!-- <button id="test" onclick="spoof()">CLICK</button> -->
+
+<a href="https://google.com">CLICKKKKK</a>
 
 <script>
     function spoof(){
-        window.open("https://google.com")
+        // setTimeout(() => {
+        //     window.open("https://google.com")
+        // }, 2000);
 
-        setTimeout(() => {
-            window.open("https://abc.com")
-        }, 2000);
-    }
-
+    
+    const test = document.getElementById("test")
     //
-    navigator.share({
+    test.navigator.share({
         title: 'halooooooo'
     })
+
+
+}
 </script>
