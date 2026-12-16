@@ -1,20 +1,11 @@
-<!-- <button id="test" onclick="spoof()">CLICK</button> -->
-
-<a href="https://google.com">CLICKKKKK</a>
+<a id="poc" href="https://google.com">Right Click</a>
 
 <script>
-    function spoof(){
-        // setTimeout(() => {
-        //     window.open("https://google.com")
-        // }, 2000);
+const poc = document.getElementById("poc");
 
-    
-    const test = document.getElementById("test")
-    //
-    test.navigator.share({
-        title: 'halooooooo'
+poc.addEventListener('click', function(){
+    navigator.share({
+        title : 'Interceptt'
     })
-
-
-}
+})
 </script>
