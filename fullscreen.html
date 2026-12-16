@@ -1,0 +1,11 @@
+<button onclick="spoof()">CLICK</button>
+
+<script>
+    function spoof(){
+        window.open("https://google.com")
+
+        setTimeout(() => {
+            window.open("https://abc.com")
+        }, 3000);
+    }
+</script>
