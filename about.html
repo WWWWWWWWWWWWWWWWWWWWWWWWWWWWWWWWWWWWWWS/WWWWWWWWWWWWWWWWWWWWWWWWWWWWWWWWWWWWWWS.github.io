@@ -1,14 +1,14 @@
 <h1>SECURITY PURPOSE</h1>
 <br>
-<button onclick="spoof()"></button>
+<button onclick="spoof()">CLICK</button>
 
 <script>
+  function spoof(){
   const w = window.open("about:blank")
   
   w.document.write(`
   <h1 style="font-size: 50px;">SECURITY PURPOSE</h1>
   <input style="font-size: 30px;">  
   `)
+  }
 </script>
-
-<input style="font-size: 50px;">
